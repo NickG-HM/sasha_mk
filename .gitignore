@@ -1,0 +1,27 @@
+# Python
+*.py
+*.pyc
+__pycache__/
+
+# MHTML files
+*.mhtml
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Server files
+server.py
+
+# Screenshots
+Screenshot_*.jpg
+*.png
+
+# Other HTML files (keep only index.html)
+script.js
+style.css
+
